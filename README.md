@@ -1,3 +1,7 @@
+> This project has been moved to [**prewind**](https://github.com/art70x/prewind).
+
+> @art70x/prewind is **DEPRICATED**.
+
 # 🌀 Prewind
 
 > write less, expand more
